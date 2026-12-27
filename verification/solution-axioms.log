@@ -1,0 +1,9 @@
+'newton_certificate_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'cleared_newton_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'row2_ledger_polynomial_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'paired_recurrence_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSpinCertificate.polynomial_nonnegative_of_forward_differences' depends on axioms: [propext,
+'SixSpinCertificate.cleared_certificate_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSpinCertificate.cone_mem_iff_scalar_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSpinCertificate.cone_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixSpinCertificate.cone_smul' depends on axioms: [propext, Classical.choice, Quot.sound]

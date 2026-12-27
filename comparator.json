@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "newton_certificate_nonnegative",
+    "cleared_newton_nonnegative",
+    "row2_ledger_polynomial_nonnegative",
+    "paired_recurrence_factors",
+    "SixSpinCertificate.polynomial_nonnegative_of_forward_differences",
+    "SixSpinCertificate.cleared_certificate_nonnegative",
+    "SixSpinCertificate.cone_mem_iff_scalar_tests",
+    "SixSpinCertificate.cone_add",
+    "SixSpinCertificate.cone_smul"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

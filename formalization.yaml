@@ -1,0 +1,143 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Newton certificates and finite cone arithmetic for Witten 6-spin balancing",
+    "description": "The verified results cover nonnegative finite Newton certificates, a particular exact two-row ledger polynomial, paired recurrence arithmetic, and the theorem that a polynomial with nonnegative iterated forward differences through its degree has nonnegative natural evaluations. They also cover positive denominator clearing and the equivalence and closure of the finite cone under addition and nonnegative scalar multiplication. The geometric Witten classes, recursion identities, full coefficient ledger, degree bound, matrix transfer and complete balancing theorem are not formalized.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.AG"
+    ],
+    "msc2020": [
+      "14H10",
+      "05A19"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Balancing genus-zero Witten 6-spin descendant numbers",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, private draft dated December 26, 2026; not yet assigned a public identifier.",
+      "relationship": "formalizes",
+      "note": "Sections 3–6 arithmetic certificates and cone membership/closure. Only the exact compared supporting statements are formalized, not the manuscript theorem as a whole."
+    },
+    {
+      "title": "Liu, Wei, Xu, Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers",
+      "id": "https://arxiv.org/abs/2612.38730v1",
+      "type": "paper",
+      "relationship": "background",
+      "note": "The source motivating the companion manuscript; its full theorem is not asserted to be formalized here."
+    }
+  ],
+  "status": {
+    "scope": "The verified results cover nonnegative finite Newton certificates, a particular exact two-row ledger polynomial, paired recurrence arithmetic, and the theorem that a polynomial with nonnegative iterated forward differences through its degree has nonnegative natural evaluations. They also cover positive denominator clearing and the equivalence and closure of the finite cone under addition and nonnegative scalar multiplication. The geometric Witten classes, recursion identities, full coefficient ledger, degree bound, matrix transfer and complete balancing theorem are not formalized.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "The geometric Witten classes, recursion identities, full coefficient ledger, degree bound, matrix transfer and complete balancing theorem are not formalized. The statement and proof are presented in the Challenge and Solution modules, with exactly the stated hypotheses."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Separate scoped statement review and direct independent compiler/axiom checks. Official Palomar comparator and editorial review have not yet occurred."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "newton_certificate_nonnegative",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "cleared_newton_nonnegative",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "row2_ledger_polynomial_nonnegative",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "paired_recurrence_factors",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "SixSpinCertificate.polynomial_nonnegative_of_forward_differences",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "SixSpinCertificate.cleared_certificate_nonnegative",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "SixSpinCertificate.cone_mem_iff_scalar_tests",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "SixSpinCertificate.cone_add",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      },
+      {
+        "source": "Sections 3–6 arithmetic certificates and cone membership/closure",
+        "lean": "SixSpinCertificate.cone_smul",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact Lean statement, scoped component rather than whole manuscript."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}
